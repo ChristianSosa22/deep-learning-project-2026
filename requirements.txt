@@ -1,0 +1,10 @@
+tensorflow>=2.16
+numpy
+pandas
+scikit-learn>=1.2
+matplotlib
+seaborn
+datasets
+requests
+pydot
+jupyter
